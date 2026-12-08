@@ -30,8 +30,8 @@ export default function AxionElectricalPage() {
           image: "/images/drone-controls.png",
         },
         {
-          title: "Industrial product electronics",
-          text: "Board-level design, Ethernet-facing hardware, connector access, and enclosure-aware electronics packaging.",
+          title: "Product electronics",
+          text: "Board-level design, wired and wireless connectivity, connector access, and enclosure-aware electronics packaging.",
           image: "/images/pcb-redesign.png",
         },
         {

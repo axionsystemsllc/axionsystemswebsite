@@ -83,7 +83,7 @@ const industries = [
   {
     title: "Product Prototyping",
     text: "PCB, enclosure, mechanical, and software prototypes built for testing, debugging, and handoff.",
-    image: "/images/real/tank-vision-exploded.png",
+    image: "/images/generated/warm-electronics-bench.png",
   },
   {
     title: "Power & Energy",
